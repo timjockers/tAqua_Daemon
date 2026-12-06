@@ -399,6 +399,3 @@ The web interface writes the settings to the `taqua.cfg` file used by the daemon
 The repository is available at:
 
 [https://github.com/timjockers/tAqua_Web](https://github.com/timjockers/tAqua_Web)
-
-# To-Dos
-- [ ] README.md: Add autostart instructions
